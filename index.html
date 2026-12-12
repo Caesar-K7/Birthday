@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFD93D">
+<title>Birthday Fatimah</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☀️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><div class="clouds-mini"></div>
+  <div class="mini-sun"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="#FFD93D"/><circle cx="40" cy="45" r="4" fill="#5a3a1a"/><circle cx="60" cy="45" r="4" fill="#5a3a1a"/><path d="M38 58q12 12 24 0" stroke="#5a3a1a" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>
+  <div class="ray-loader"></div><p>Preparing your little sunshine...</p></div>
+
+<nav id="nav"><a class="logo" href="#home">☀️ Sunshine</a>
+  <button id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul id="menu">
+    <li><a href="#home">Home</a></li><li><a href="#message">Message</a></li><li><a href="#music">Music</a></li><li><a href="#cake">Cake</a></li><li><a href="#surprise">Surprise</a></li>
+  </ul></nav>
+
+<header id="home" class="section hero">
+  <div id="sparkles-hero" class="particles"></div><div id="clouds" class="particles"></div>
+  <div class="sun-wrap" id="sunWrap" title="Klik aku!">
+    <div class="rays"></div>
+    <div class="sun-core">
+      <div class="face-wrap">
+        <img id="sunFace" alt="Wajah matahari" class="sun-img">
+        <svg id="faceFallback" viewBox="0 0 100 100" class="face-fallback">
+          <g class="eyes"><ellipse cx="38" cy="42" rx="5" ry="6" fill="#5a3a1a"/><ellipse cx="62" cy="42" rx="5" ry="6" fill="#5a3a1a"/></g>
+          <path class="smile" d="M34 58q16 18 32 0" stroke="#5a3a1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <i class="cheek l"></i><i class="cheek r"></i>
+    </div>
+  </div>
+  <div class="butterflies" id="butterflies"></div>
+  <div class="hills"><div class="hill h1"></div><div class="hill h2"></div><div class="flowers" id="flowers"></div><div class="grass" id="grass"></div></div>
+  <div class="hero-text">
+    <h1>Hey, <span class="rname"></span>!</h1>
+    <h2>Today is your special day!</h2>
+    <p>A little sunshine, a little happiness, and a whole lot of hope.</p>
+    <button class="btn" id="openSurprise">Open Your Birthday Surprise</button>
+  </div>
+</header>
+
+<section id="message" class="section reveal">
+  <h2 class="title">A Letter Just For You</h2>
+  <div class="envelope-stage">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">
+      <div class="letter"><div class="letter-in"><p class="to">Dear <span class="rname"></span>,</p><p id="typed" class="typed"></p><p class="from" id="from"></p></div></div>
+      <div class="env-back"></div><div class="env-front"></div><div class="flap"></div>
+      <div class="seal">☀️</div>
+    </div>
+    <p class="hint" id="envHint">Jangan lupa dibuka yaaa</p>
+    <div id="sparkles-letter" class="particles"></div>
+  </div>
+</section>
+
+<section id="music" class="section reveal">
+  <h2 class="title">One Special Song</h2>
+  <div class="player">
+    <div class="cover-wrap"><div class="cover" id="cover"><span>♪</span></div></div>
+    <h3 id="songTitle"></h3><p id="songArtist"></p>
+    <div class="eq" id="eq"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="prog"><span id="cur">0:00</span><input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="Progress"><span id="dur">0:00</span></div>
+    <div class="controls">
+      <button id="playBtn" class="play" aria-label="Play">▶</button>
+      <div class="vol"><span>🔊</span><input type="range" id="vol" min="0" max="1" step="0.01" value="0.8" aria-label="Volume"></div>
+    </div>
+    <a id="spotifyBtn" class="spotify" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M5.5 9c4-1.2 8.500-.9 12 1.100M6.200 12.400c3.300-1 7-.7 9.800.9M7 15.500c2.600-.7 5.300-.5 7.500.8" stroke="#000" stroke-width="1.800" fill="none" stroke-linecap="round"/></svg> Listen on Spotify</a>
+    <!-- <p id="audioErr" class="err" hidden>File audio belum ditemukan. Taruh MP3 di assets/music/.</p> -->
+  </div>
+</section>
+
+<section id="cake" class="section reveal">
+  <h2 class="title">Make A Wish</h2>
+  <div class="cake-stage" id="cakeStage">
+    <div class="cake" id="cake">
+      <div class="candles" id="candles"></div>
+      <div class="tier t3"><div class="frost"></div><i class="cherry"></i><i class="berry b1"></i><i class="berry b2"></i></div>
+      <div class="tier t2"><div class="frost"></div><div class="sprinkles"></div></div>
+      <div class="tier t1"><div class="frost"></div><div class="sprinkles"></div></div>
+      <div class="plate"></div>
+    </div>
+    <p class="wish" id="wishText">&nbsp;</p>
+    <div class="wish-box" id="wishBox" hidden>
+      <label for="wishInput">TSejujur jujurnya, harapan kamu dimomen ini apa im? ✨</label>
+      <textarea id="wishInput" maxlength="300" rows="3" placeholder="Semoga tahun ini..."></textarea>
+      <small><span id="wishCount">0</span>/300 · Harapanmu akan dikirim ke <b id="wishTo"></b></small>
+    </div>
+    <div class="cake-btns"><button class="btn" id="lightBtn">Light the Candles</button><button class="btn pink" id="blowBtn" hidden>Blow the Candles</button></div>
+  </div>
+</section>
+
+<section id="surprise" class="section sunset reveal">
+  <div id="stars" class="particles"></div>
+  <div class="horizon-sun"></div><div class="cloud c-a"></div><div class="cloud c-b"></div>
+  <div class="surprise-inner">
+    <h2 class="title" id="surTitle">Wait... There's One More Surprise!</h2>
+    <button class="btn" id="surBtn">Click for a Surprise</button>
+    <div class="final" id="final"><div class="moon-sun">☀️</div><p id="finalMsg"></p></div>
+  </div>
+  <div id="hearts" class="particles"></div>
+</section>
+
+<footer><span>Cuma buat Ima, please jangan dibagiin keorang lain ya :)</span></footer>
+
+<canvas id="confetti"></canvas>
+
+<script src="js/config.js"></script>
+<script src="js/music.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
